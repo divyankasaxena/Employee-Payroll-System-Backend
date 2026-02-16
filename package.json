@@ -1,0 +1,25 @@
+{
+  "name": "employee-payroll-system-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divyankasaxena/Employee-Payroll-System-Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/divyankasaxena/Employee-Payroll-System-Backend/issues"
+  },
+  "homepage": "https://github.com/divyankasaxena/Employee-Payroll-System-Backend#readme",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1"
+  }
+}
