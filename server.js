@@ -16,7 +16,7 @@ app.get("/", async (req, res) => {
 app.get("/add", async (req, res) => {
   res.render("add");
 });
-app.post("/add", async (req, res) => {
+app.post("/add", async (req, res) => {node
   const { name, department, salary } = req.body;
 
   if (!name || !department || salary < 0) {
